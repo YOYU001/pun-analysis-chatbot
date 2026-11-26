@@ -287,3 +287,7 @@ python experiments/error_samples.py                   # writes results/error_ana
 
 Data citation: Miller, Hempelmann & Gurevych (2017), *SemEval-2017 Task 7: Detection and Interpretation of
 English Puns*.
+
+## License
+
+Code: [MIT](LICENSE). The SemEval-2017 Task 7 data in `data/semeval_raw/` keeps its own terms (see its `LICENCE.md`).
