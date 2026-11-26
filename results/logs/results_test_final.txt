@@ -1,0 +1,22 @@
+texts=2250  dev=900  test=1350  puns=1607
+  [D3g] detection/location 0/2250
+  [D3g] detection/location 500/2250
+  [D3g] detection/location 1000/2250
+  [D3g] detection/location 1500/2250
+  [D3g] detection/location 2000/2250
+  [D3g] interpretation 0/1298
+  [D3g] interpretation 500/1298
+  [D3g] interpretation 1000/1298
+
+=== D3g hybrid+mask+freq.03 (ref)   [TEST]
+  S1 detection  tau=0.377  P=0.727  R=0.988  F1=0.838  Acc=0.725   [tp=957 fp=359 fn=12 tn=22]
+  S2 location   Cov=0.997  P=0.285  R=0.284  F1=0.284
+  S3 sense id   Cov=0.987  P=0.188  R=0.186  F1=0.187   (n=796)
+
+=== Baselines [TEST]
+  S1 random 50/50        P=0.716  R=0.488  F1=0.580  Acc=0.493
+  S1 always 'pun'        P=0.718  R=1.000  F1=0.836  Acc=0.718
+  S2 random content word Cov=1.000  P=0.209  R=0.209  F1=0.209
+  S2 last content word * Cov=1.000  P=0.618  R=0.618  F1=0.618  (* dataset position bias; reference only, not used by our method)
+  S3 MFS   (gold pun word) Cov=0.987  P=0.164  R=0.162  F1=0.163
+  S3 Lesk  (gold pun word) Cov=0.987  P=0.181  R=0.178  F1=0.180

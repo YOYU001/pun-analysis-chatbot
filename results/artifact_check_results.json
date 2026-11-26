@@ -1,0 +1,11 @@
+{
+ "length_only": 0.6867229393952003,
+ "length_chars_punct": 0.8058358600252976,
+ "sbert_embedding_lr": 0.8939263583408901,
+ "handwritten_16": {
+  "auc": 0.640625,
+  "accuracy_at_0.5": 0.5,
+  "non_puns_called_pun": 8
+ },
+ "our_wordnet_detector_nested_cv_auc": 0.665
+}

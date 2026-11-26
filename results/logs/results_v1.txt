@@ -1,0 +1,79 @@
+texts=2250  dev=675  test=1575  puns=1607
+  [A] detection/location 0/2250
+  [A] detection/location 500/2250
+  [A] detection/location 1000/2250
+  [A] detection/location 1500/2250
+  [A] detection/location 2000/2250
+  [A] interpretation 0/1298
+  [A] interpretation 500/1298
+  [A] interpretation 1000/1298
+
+=== A  sentence + gloss
+  S1 detection   tau(dev-tuned)=0.005   dev F1=0.834
+     TEST P=0.721  R=0.988  F1=0.833  Acc=0.717   [tp=1113 fp=431 fn=14 tn=17]
+  S2 location    TEST Cov=0.998  P=0.242  R=0.241  F1=0.242
+  S3 sense id    TEST Cov=0.902  P=0.197  R=0.177  F1=0.186   (n=897)
+  [B] detection/location 0/2250
+  [B] detection/location 500/2250
+  [B] detection/location 1000/2250
+  [B] detection/location 1500/2250
+  [B] detection/location 2000/2250
+  [B] interpretation 0/1298
+  [B] interpretation 500/1298
+  [B] interpretation 1000/1298
+
+=== B  sentence + enhanced
+  S1 detection   tau(dev-tuned)=0.096   dev F1=0.835
+     TEST P=0.722  R=0.988  F1=0.834  Acc=0.719   [tp=1114 fp=430 fn=13 tn=18]
+  S2 location    TEST Cov=0.995  P=0.318  R=0.317  F1=0.318
+  S3 sense id    TEST Cov=0.902  P=0.221  R=0.200  F1=0.210   (n=897)
+  [C] detection/location 0/2250
+  [C] detection/location 500/2250
+  [C] detection/location 1000/2250
+  [C] detection/location 1500/2250
+  [C] detection/location 2000/2250
+  [C] interpretation 0/1298
+  [C] interpretation 500/1298
+  [C] interpretation 1000/1298
+
+=== C  context  + gloss
+  S1 detection   tau(dev-tuned)=-0.043   dev F1=0.849
+     TEST P=0.747  R=0.957  F1=0.839  Acc=0.737   [tp=1078 fp=365 fn=49 tn=83]
+  S2 location    TEST Cov=0.976  P=0.208  R=0.203  F1=0.206
+  S3 sense id    TEST Cov=0.901  P=0.200  R=0.181  F1=0.190   (n=897)
+  [C2] detection/location 0/2250
+  [C2] detection/location 500/2250
+  [C2] detection/location 1000/2250
+  [C2] detection/location 1500/2250
+  [C2] detection/location 2000/2250
+  [C2] interpretation 0/1298
+  [C2] interpretation 500/1298
+  [C2] interpretation 1000/1298
+
+=== C2 context  + enhanced
+  S1 detection   tau(dev-tuned)=-0.045   dev F1=0.846
+     TEST P=0.755  R=0.949  F1=0.841  Acc=0.743   [tp=1069 fp=347 fn=58 tn=101]
+  S2 location    TEST Cov=0.965  P=0.221  R=0.213  F1=0.217
+  S3 sense id    TEST Cov=0.901  P=0.207  R=0.186  F1=0.196   (n=897)
+  [C3] detection/location 0/2250
+  [C3] detection/location 500/2250
+  [C3] detection/location 1000/2250
+  [C3] detection/location 1500/2250
+  [C3] detection/location 2000/2250
+  [C3] interpretation 0/1298
+  [C3] interpretation 500/1298
+  [C3] interpretation 1000/1298
+
+=== C3 context  + enhanced + domain
+  S1 detection   tau(dev-tuned)=-0.119   dev F1=0.847
+     TEST P=0.769  R=0.902  F1=0.830  Acc=0.736   [tp=1017 fp=306 fn=110 tn=142]
+  S2 location    TEST Cov=0.919  P=0.240  R=0.221  F1=0.230
+  S3 sense id    TEST Cov=0.901  P=0.207  R=0.186  F1=0.196   (n=897)
+
+=== Baselines (TEST)
+  S1 random 50/50       P=0.708  R=0.482  F1=0.573  Acc=0.487
+  S1 always 'pun'       P=0.716  R=1.000  F1=0.834  Acc=0.716
+  S2 random content word Cov=1.000  P=0.188  R=0.188  F1=0.188
+  S2 last content word * Cov=1.000  P=0.605  R=0.605  F1=0.605  (* exploits dataset position bias; reference only)
+  S3 MFS   (gold pun word) Cov=0.902  P=0.173  R=0.156  F1=0.164
+  S3 Lesk  (gold pun word) Cov=0.902  P=0.209  R=0.188  F1=0.198

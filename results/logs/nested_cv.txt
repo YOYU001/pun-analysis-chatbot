@@ -1,0 +1,21 @@
+  fold 1/5  train=1800 test=450  thr_balanced=0.56  thr_chat=0.37
+  fold 2/5  train=1800 test=450  thr_balanced=0.50  thr_chat=0.38
+  fold 3/5  train=1800 test=450  thr_balanced=0.55  thr_chat=0.36
+  fold 4/5  train=1800 test=450  thr_balanced=0.53  thr_chat=0.37
+  fold 5/5  train=1800 test=450  thr_balanced=0.54  thr_chat=0.38
+
+NESTED grouped 5-fold CV over all 2250 texts (homographic)
+  S1 detection [balanced  ] P=0.812 R=0.571 F1=0.670 (95% CI 0.650-0.689) Acc=0.599  [tp=917 fp=212 fn=690 tn=431]
+  S1 detection [chatbot   ] P=0.758 R=0.902 F1=0.824 (95% CI 0.808-0.839) Acc=0.724  [tp=1449 fp=463 fn=158 tn=180]
+  S1 detection [always-pun] P=0.714 R=1.000 F1=0.833 (95% CI 0.820-0.847) Acc=0.714  [tp=1607 fp=643 fn=0 tn=0]
+  S1 ROC-AUC = 0.665 (95% CI 0.637-0.693)
+  S2 location accuracy = 0.465 (95% CI 0.440-0.489), n=1607;  random word 0.192
+  sense id 0/1298
+  sense id 400/1298
+  sense id 800/1298
+  sense id 1200/1298
+  S3 sense id [ours ] F1 = 0.197 (95% CI 0.177-0.222), n=1298
+  S3 sense id [MFS  ] F1 = 0.166 (95% CI 0.146-0.187), n=1298
+  S3 sense id [Lesk ] F1 = 0.176 (95% CI 0.158-0.197), n=1298
+  S3 ours - Lesk (paired, recall) = +0.021 (95% CI -0.002 to +0.042)
+saved nested_cv_results.json

@@ -1,0 +1,99 @@
+texts=2250  dev=900  test=1350  puns=1607
+  [D1] detection/location 0/900
+  [D1] detection/location 500/900
+  [D1] interpretation 0/502
+  [D1] interpretation 500/502
+
+=== D1  sentence+mask   [DEV]
+  S1 detection  tau=0.316  P=0.717  R=0.989  F1=0.831  Acc=0.716   [tp=631 fp=249 fn=7 tn=13]
+  S2 location   Cov=1.000  P=0.324  R=0.324  F1=0.324
+  S3 sense id   Cov=0.996  P=0.156  R=0.155  F1=0.156   (n=502)
+  [D1g] detection/location 0/900
+  [D1g] detection/location 500/900
+  [D1g] interpretation 0/502
+  [D1g] interpretation 500/502
+
+=== D1g sentence+mask+freq.03   [DEV]
+  S1 detection  tau=0.355  P=0.716  R=0.987  F1=0.830  Acc=0.713   [tp=630 fp=250 fn=8 tn=12]
+  S2 location   Cov=1.000  P=0.281  R=0.281  F1=0.281
+  S3 sense id   Cov=0.996  P=0.184  R=0.183  F1=0.184   (n=502)
+  [D2] detection/location 0/900
+  [D2] detection/location 500/900
+  [D2] interpretation 0/502
+  [D2] interpretation 500/502
+
+=== D2  context   [DEV]
+  S1 detection  tau=0.360  P=0.747  R=0.959  F1=0.840  Acc=0.741   [tp=612 fp=207 fn=26 tn=55]
+  S2 location   Cov=0.986  P=0.278  R=0.274  F1=0.276
+  S3 sense id   Cov=0.996  P=0.142  R=0.141  F1=0.142   (n=502)
+  [D2g] detection/location 0/900
+  [D2g] detection/location 500/900
+  [D2g] interpretation 0/502
+  [D2g] interpretation 500/502
+
+=== D2g context+freq.03   [DEV]
+  S1 detection  tau=0.367  P=0.742  R=0.972  F1=0.841  Acc=0.740   [tp=620 fp=216 fn=18 tn=46]
+  S2 location   Cov=0.986  P=0.245  R=0.241  F1=0.243
+  S3 sense id   Cov=0.996  P=0.162  R=0.161  F1=0.162   (n=502)
+  [D3] detection/location 0/900
+  [D3] detection/location 500/900
+  [D3] interpretation 0/502
+  [D3] interpretation 500/502
+
+=== D3  hybrid+mask   [DEV]
+  S1 detection  tau=0.351  P=0.724  R=0.989  F1=0.836  Acc=0.726   [tp=631 fp=240 fn=7 tn=22]
+  S2 location   Cov=1.000  P=0.375  R=0.375  F1=0.375
+  S3 sense id   Cov=0.996  P=0.166  R=0.165  F1=0.166   (n=502)
+  [D3g] detection/location 0/900
+  [D3g] detection/location 500/900
+  [D3g] interpretation 0/502
+  [D3g] interpretation 500/502
+
+=== D3g hybrid+mask+freq.03   [DEV]
+  S1 detection  tau=0.377  P=0.718  R=0.991  F1=0.833  Acc=0.718   [tp=632 fp=248 fn=6 tn=14]
+  S2 location   Cov=1.000  P=0.299  R=0.299  F1=0.299
+  S3 sense id   Cov=0.996  P=0.214  R=0.213  F1=0.214   (n=502)
+  [D3h] detection/location 0/900
+  [D3h] detection/location 500/900
+  [D3h] interpretation 0/502
+  [D3h] interpretation 500/502
+
+=== D3h hybrid+mask+freq.06   [DEV]
+  S1 detection  tau=0.404  P=0.718  R=0.991  F1=0.833  Acc=0.718   [tp=632 fp=248 fn=6 tn=14]
+  S2 location   Cov=1.000  P=0.215  R=0.215  F1=0.215
+  S3 sense id   Cov=0.996  P=0.204  R=0.203  F1=0.204   (n=502)
+  [D3b] detection/location 0/900
+  [D3b] detection/location 500/900
+  [D3b] interpretation 0/502
+  [D3b] interpretation 500/502
+
+=== D3b hybrid+mask+freq.03+beta.1   [DEV]
+  S1 detection  tau=0.250  P=0.719  R=0.992  F1=0.834  Acc=0.720   [tp=633 fp=247 fn=5 tn=15]
+  S2 location   Cov=1.000  P=0.312  R=0.312  F1=0.312
+  S3 sense id   Cov=0.996  P=0.212  R=0.211  F1=0.212   (n=502)
+  [D4g] detection/location 0/900
+  [D4g] detection/location 500/900
+  [D4g] interpretation 0/502
+  [D4g] interpretation 500/502
+
+=== D4g hybrid+mask+freq.03+domain   [DEV]
+  S1 detection  tau=0.374  P=0.722  R=0.984  F1=0.833  Acc=0.720   [tp=628 fp=242 fn=10 tn=20]
+  S2 location   Cov=1.000  P=0.312  R=0.312  F1=0.312
+  S3 sense id   Cov=0.996  P=0.198  R=0.197  F1=0.198   (n=502)
+  [D5g] detection/location 0/900
+  [D5g] detection/location 500/900
+  [D5g] interpretation 0/502
+  [D5g] interpretation 500/502
+
+=== D5g hybrid+gloss+mask+freq.03   [DEV]
+  S1 detection  tau=0.437  P=0.720  R=0.984  F1=0.832  Acc=0.718   [tp=628 fp=244 fn=10 tn=18]
+  S2 location   Cov=1.000  P=0.287  R=0.287  F1=0.287
+  S3 sense id   Cov=0.996  P=0.186  R=0.185  F1=0.186   (n=502)
+
+=== Baselines [DEV]
+  S1 random 50/50        P=0.671  R=0.461  F1=0.546  Acc=0.458
+  S1 always 'pun'        P=0.709  R=1.000  F1=0.830  Acc=0.709
+  S2 random content word Cov=1.000  P=0.168  R=0.168  F1=0.168
+  S2 last content word * Cov=1.000  P=0.566  R=0.566  F1=0.566  (* dataset position bias; reference only, not used by our method)
+  S3 MFS   (gold pun word) Cov=0.996  P=0.170  R=0.169  F1=0.170
+  S3 Lesk  (gold pun word) Cov=0.996  P=0.172  R=0.171  F1=0.172

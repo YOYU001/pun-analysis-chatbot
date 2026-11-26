@@ -1,0 +1,272 @@
+{
+ "pun": [
+  {
+   "sentence": "I used to be a banker, but I lost interest.",
+   "word": "interest",
+   "orig": -3.0136263370513916,
+   "reading1": -3.556326150894165,
+   "reading2": -3.4084413051605225,
+   "drop1": 0.5426998138427734,
+   "drop2": 0.39481496810913086,
+   "worst_drop": 0.5426998138427734,
+   "worst_abs": -3.556326150894165
+  },
+  {
+   "sentence": "The electrician was shocked when he received the bill.",
+   "word": "shocked",
+   "orig": -4.1710686683654785,
+   "reading1": -3.772735834121704,
+   "reading2": -4.298111438751221,
+   "drop1": -0.3983328342437744,
+   "drop2": 0.1270427703857422,
+   "worst_drop": 0.1270427703857422,
+   "worst_abs": -4.298111438751221
+  },
+  {
+   "sentence": "The past, present and future walked into a bar. It was tense.",
+   "word": "tense",
+   "orig": -4.220371246337891,
+   "reading1": -4.347992897033691,
+   "reading2": -4.499121189117432,
+   "drop1": 0.12762165069580078,
+   "drop2": 0.278749942779541,
+   "worst_drop": 0.278749942779541,
+   "worst_abs": -4.499121189117432
+  },
+  {
+   "sentence": "The scarecrow won an award because he was outstanding in his field.",
+   "word": "outstanding",
+   "orig": -4.300405979156494,
+   "reading1": -4.5594305992126465,
+   "reading2": -4.338637351989746,
+   "drop1": 0.25902462005615234,
+   "drop2": 0.03823137283325195,
+   "worst_drop": 0.25902462005615234,
+   "worst_abs": -4.5594305992126465
+  },
+  {
+   "sentence": "I'm reading a book about anti-gravity. It's impossible to put down.",
+   "word": "put down",
+   "orig": -3.6910154819488525,
+   "reading1": -3.6068778038024902,
+   "reading2": -3.518472194671631,
+   "drop1": -0.0841376781463623,
+   "drop2": -0.17254328727722168,
+   "worst_drop": -0.0841376781463623,
+   "worst_abs": -3.6068778038024902
+  },
+  {
+   "sentence": "She had a photographic memory but never developed it.",
+   "word": "developed",
+   "orig": -4.481820583343506,
+   "reading1": -5.368843078613281,
+   "reading2": -4.766062259674072,
+   "drop1": 0.8870224952697754,
+   "drop2": 0.2842416763305664,
+   "worst_drop": 0.8870224952697754,
+   "worst_abs": -5.368843078613281
+  },
+  {
+   "sentence": "I used to be addicted to soap, but I'm clean now.",
+   "word": "clean",
+   "orig": -3.3324227333068848,
+   "reading1": -3.9565675258636475,
+   "reading2": -3.735491991043091,
+   "drop1": 0.6241447925567627,
+   "drop2": 0.40306925773620605,
+   "worst_drop": 0.6241447925567627,
+   "worst_abs": -3.9565675258636475
+  },
+  {
+   "sentence": "Parallel lines have so much in common. It's a shame they'll never meet.",
+   "word": "meet",
+   "orig": -3.8830862045288086,
+   "reading1": -3.607638120651245,
+   "reading2": -3.8043839931488037,
+   "drop1": -0.2754480838775635,
+   "drop2": -0.07870221138000488,
+   "worst_drop": -0.07870221138000488,
+   "worst_abs": -3.8043839931488037
+  }
+ ],
+ "ordinary": [
+  {
+   "sentence": "I deposited the check at the bank.",
+   "word": "bank",
+   "orig": -4.3928985595703125,
+   "reading1": -4.660765647888184,
+   "reading2": -5.299872875213623,
+   "drop1": 0.2678670883178711,
+   "drop2": 0.9069743156433105,
+   "worst_drop": 0.9069743156433105,
+   "worst_abs": -5.299872875213623
+  },
+  {
+   "sentence": "We sat on the river bank.",
+   "word": "bank",
+   "orig": -5.180233955383301,
+   "reading1": -4.952658653259277,
+   "reading2": -6.290038108825684,
+   "drop1": -0.22757530212402344,
+   "drop2": 1.1098041534423828,
+   "worst_drop": 1.1098041534423828,
+   "worst_abs": -6.290038108825684
+  },
+  {
+   "sentence": "The bat flew out of the cave.",
+   "word": "bat",
+   "orig": -4.454801559448242,
+   "reading1": -4.492549896240234,
+   "reading2": -5.168526649475098,
+   "drop1": 0.03774833679199219,
+   "drop2": 0.7137250900268555,
+   "worst_drop": 0.7137250900268555,
+   "worst_abs": -5.168526649475098
+  },
+  {
+   "sentence": "The player swung the bat at the ball.",
+   "word": "bat",
+   "orig": -4.252058506011963,
+   "reading1": -5.1095290184021,
+   "reading2": -5.1895670890808105,
+   "drop1": 0.8574705123901367,
+   "drop2": 0.9375085830688477,
+   "worst_drop": 0.9375085830688477,
+   "worst_abs": -5.1895670890808105
+  },
+  {
+   "sentence": "The dog's bark woke the neighbors.",
+   "word": "bark",
+   "orig": -5.453719615936279,
+   "reading1": -6.496946334838867,
+   "reading2": -5.576537609100342,
+   "drop1": 1.043226718902588,
+   "drop2": 0.1228179931640625,
+   "worst_drop": 1.043226718902588,
+   "worst_abs": -6.496946334838867
+  },
+  {
+   "sentence": "The tree bark was rough after the storm.",
+   "word": "bark",
+   "orig": -5.290685653686523,
+   "reading1": -5.143176555633545,
+   "reading2": -6.555217266082764,
+   "drop1": -0.14750909805297852,
+   "drop2": 1.2645316123962402,
+   "worst_drop": 1.2645316123962402,
+   "worst_abs": -6.555217266082764
+  },
+  {
+   "sentence": "The electrician fixed the outlet.",
+   "word": "outlet",
+   "orig": -6.0706562995910645,
+   "reading1": -5.530762672424316,
+   "reading2": -5.995674133300781,
+   "drop1": -0.539893627166748,
+   "drop2": -0.0749821662902832,
+   "worst_drop": -0.0749821662902832,
+   "worst_abs": -5.995674133300781
+  },
+  {
+   "sentence": "The fisherman caught a large bass.",
+   "word": "bass",
+   "orig": -5.5393967628479,
+   "reading1": -4.572817325592041,
+   "reading2": -6.328100681304932,
+   "drop1": -0.9665794372558594,
+   "drop2": 0.7887039184570312,
+   "worst_drop": 0.7887039184570312,
+   "worst_abs": -6.328100681304932
+  }
+ ],
+ "nonsense": [
+  {
+   "sentence": "The bank ate a green idea.",
+   "word": "bank",
+   "orig": -7.081955432891846,
+   "reading1": -6.8076934814453125,
+   "reading2": -6.0287604331970215,
+   "drop1": -0.2742619514465332,
+   "drop2": -1.0531949996948242,
+   "worst_drop": -0.2742619514465332,
+   "worst_abs": -6.8076934814453125
+  },
+  {
+   "sentence": "Furious tuesdays sleep inside the bat.",
+   "word": "bat",
+   "orig": -7.0940680503845215,
+   "reading1": -6.143799304962158,
+   "reading2": -6.891552925109863,
+   "drop1": -0.9502687454223633,
+   "drop2": -0.2025151252746582,
+   "worst_drop": -0.2025151252746582,
+   "worst_abs": -6.891552925109863
+  },
+  {
+   "sentence": "My bark quietly integrated the purple theorem.",
+   "word": "bark",
+   "orig": -8.69651985168457,
+   "reading1": -8.703717231750488,
+   "reading2": -7.11742639541626,
+   "drop1": 0.007197380065917969,
+   "drop2": -1.5790934562683105,
+   "worst_drop": 0.007197380065917969,
+   "worst_abs": -8.703717231750488
+  },
+  {
+   "sentence": "The interest paddled a hungry silence.",
+   "word": "interest",
+   "orig": -7.930444240570068,
+   "reading1": -6.628201961517334,
+   "reading2": -8.004672050476074,
+   "drop1": -1.3022422790527344,
+   "drop2": 0.07422780990600586,
+   "worst_drop": 0.07422780990600586,
+   "worst_abs": -8.004672050476074
+  },
+  {
+   "sentence": "A bass negotiated with yesterday's umbrella.",
+   "word": "bass",
+   "orig": -7.8964409828186035,
+   "reading1": -6.339154243469238,
+   "reading2": -7.1359543800354,
+   "drop1": -1.5572867393493652,
+   "drop2": -0.7604866027832031,
+   "worst_drop": -0.7604866027832031,
+   "worst_abs": -7.1359543800354
+  },
+  {
+   "sentence": "The match whispered the cathedral into soup.",
+   "word": "match",
+   "orig": -8.069212913513184,
+   "reading1": -7.3868560791015625,
+   "reading2": -7.492568492889404,
+   "drop1": -0.6823568344116211,
+   "drop2": -0.5766444206237793,
+   "worst_drop": -0.5766444206237793,
+   "worst_abs": -7.492568492889404
+  },
+  {
+   "sentence": "Seven bills dreamed of calm mathematics.",
+   "word": "bill",
+   "orig": -8.976999282836914,
+   "reading1": -9.189324378967285,
+   "reading2": -7.895035743713379,
+   "drop1": 0.2123250961303711,
+   "drop2": -1.0819635391235352,
+   "worst_drop": 0.2123250961303711,
+   "worst_abs": -9.189324378967285
+  },
+  {
+   "sentence": "The pitcher unfolded a sleepy algorithm.",
+   "word": "pitcher",
+   "orig": -8.853043556213379,
+   "reading1": -8.469622611999512,
+   "reading2": -8.229891777038574,
+   "drop1": -0.3834209442138672,
+   "drop2": -0.6231517791748047,
+   "worst_drop": -0.3834209442138672,
+   "worst_abs": -8.469622611999512
+  }
+ ]
+}

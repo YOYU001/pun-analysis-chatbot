@@ -1,0 +1,24 @@
+# Pun analysis chatbot (CNIT 58100, Group 9) - Python packages
+# Tested with Python 3.11 on Windows 11 (CPU only, no GPU needed).
+#
+# Setup (about 10 minutes, ~1.5 GB download, mostly PyTorch):
+#   conda create -n group_project python=3.11 -y
+#   conda activate group_project
+#   pip install -r requirements.txt
+#   python setup_data.py          # downloads WordNet 3.1 / stopwords (NLTK) and the Sentence-BERT model
+#   python chatbot.py --demo      # quick check
+#
+# Not needed to run the project (only used when producing the Word report): python-docx
+
+# --- core ---
+nltk==3.10.3                  # WordNet 3.1 interface
+sentence-transformers==6.1.0  # Sentence-BERT (all-MiniLM-L6-v2 is downloaded on first use)
+torch==2.14.1                 # CPU build is fine; on Windows the PyPI wheel is CPU-only
+numpy==2.4.6
+scikit-learn==1.9.1           # logistic regression, cross-validation, metrics
+
+# --- evaluation / data ---
+defusedxml==0.7.1             # safe parsing of the downloaded SemEval XML
+
+# --- coherence test only (coherence_test.py downloads distilgpt2, ~330 MB) ---
+transformers==5.19.0          # also installed as a dependency of sentence-transformers

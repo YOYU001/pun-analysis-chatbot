@@ -1,0 +1,289 @@
+{
+ "contrastive": {
+  "n_pairs": 7,
+  "rows": [
+   {
+    "word": "bank",
+    "ours": "✓✓",
+    "mfs": "✗✓",
+    "lesk": "✓✓",
+    "ours_A": "savings_bank.n.02",
+    "ours_B": "bank.n.01"
+   },
+   {
+    "word": "bat",
+    "ours": "✗✓",
+    "mfs": "✓✗",
+    "lesk": "✓✓",
+    "ours_A": "bat.v.02",
+    "ours_B": "bat.v.01"
+   },
+   {
+    "word": "match",
+    "ours": "✓✓",
+    "mfs": "✓✗",
+    "lesk": "✓✓",
+    "ours_A": "match.n.01",
+    "ours_B": "match.n.02"
+   },
+   {
+    "word": "pitcher",
+    "ours": "✓✓",
+    "mfs": "✗✓",
+    "lesk": "✗✓",
+    "ours_A": "pitcher.n.02",
+    "ours_B": "pitcher.n.01"
+   },
+   {
+    "word": "mouse",
+    "ours": "✓✗",
+    "mfs": "✓✗",
+    "lesk": "✓✗",
+    "ours_A": "mouse.n.01",
+    "ours_B": "mouse.n.01"
+   },
+   {
+    "word": "crane",
+    "ours": "✓✓",
+    "mfs": "✗✗",
+    "lesk": "✗✗",
+    "ours_A": "crane.n.04",
+    "ours_B": "crane.n.05"
+   },
+   {
+    "word": "seal",
+    "ours": "✗✗",
+    "mfs": "✗✓",
+    "lesk": "✗✗",
+    "ours_A": "seal.n.03",
+    "ours_B": "seal.v.02"
+   }
+  ],
+  "sense_correct": {
+   "ours": "10/14",
+   "mfs": "6/14",
+   "lesk": "8/14"
+  },
+  "different_sense_pairs": {
+   "ours": "6/7",
+   "mfs": "0/7",
+   "lesk": "5/7"
+  }
+ },
+ "paraphrase": {
+  "n_pairs": 6,
+  "rows": [
+   {
+    "word": "bill",
+    "ours": "same",
+    "mfs": "same",
+    "lesk": "same",
+    "ours_A": "bill.n.04",
+    "ours_B": "bill.n.04"
+   },
+   {
+    "word": "bank",
+    "ours": "DIFFERENT",
+    "mfs": "same",
+    "lesk": "same",
+    "ours_A": "bank.v.02",
+    "ours_B": "depository_financial_institution.n.01"
+   },
+   {
+    "word": "pitcher",
+    "ours": "same",
+    "mfs": "same",
+    "lesk": "same",
+    "ours_A": "pitcher.n.01",
+    "ours_B": "pitcher.n.01"
+   },
+   {
+    "word": "bat",
+    "ours": "same",
+    "mfs": "same",
+    "lesk": "same",
+    "ours_A": "bat.v.02",
+    "ours_B": "bat.v.02"
+   },
+   {
+    "word": "mouse",
+    "ours": "same",
+    "mfs": "same",
+    "lesk": "same",
+    "ours_A": "mouse.n.01",
+    "ours_B": "mouse.n.01"
+   },
+   {
+    "word": "spring",
+    "ours": "same",
+    "mfs": "same",
+    "lesk": "same",
+    "ours_A": "spring.n.02",
+    "ours_B": "spring.n.02"
+   }
+  ],
+  "same_sense": {
+   "ours": "5/6",
+   "mfs": "6/6",
+   "lesk": "6/6"
+  },
+  "sense_correct": {
+   "ours": "7/12",
+   "mfs": "6/12",
+   "lesk": "6/12"
+  }
+ },
+ "cue_removal": {
+  "n": 6,
+  "rows": [
+   {
+    "word": "shocked",
+    "evidence_with": 0.312,
+    "evidence_without": 0.09,
+    "drop": 0.222,
+    "domain_sense_top_with": true,
+    "domain_sense_top_without": false
+   },
+   {
+    "word": "bass",
+    "evidence_with": 0.317,
+    "evidence_without": 0.046,
+    "drop": 0.271,
+    "domain_sense_top_with": true,
+    "domain_sense_top_without": false
+   },
+   {
+    "word": "crane",
+    "evidence_with": 0.18,
+    "evidence_without": 0.066,
+    "drop": 0.114,
+    "domain_sense_top_with": false,
+    "domain_sense_top_without": false
+   },
+   {
+    "word": "keys",
+    "evidence_with": 0.239,
+    "evidence_without": 0.194,
+    "drop": 0.045,
+    "domain_sense_top_with": false,
+    "domain_sense_top_without": false
+   },
+   {
+    "word": "court",
+    "evidence_with": 0.332,
+    "evidence_without": 0.063,
+    "drop": 0.268,
+    "domain_sense_top_with": false,
+    "domain_sense_top_without": false
+   },
+   {
+    "word": "bat",
+    "evidence_with": 0.51,
+    "evidence_without": 0.225,
+    "drop": 0.285,
+    "domain_sense_top_with": true,
+    "domain_sense_top_without": true
+   }
+  ],
+  "evidence_dropped": "6/6",
+  "mean_drop": 0.201,
+  "domain_sense_lost_top_rank": "2/6"
+ },
+ "negative": {
+  "thresholds": {
+   "balanced": 0.4799999999999999,
+   "chatbot": 0.36
+  },
+  "non_pun_rejected_balanced": "2/8",
+  "non_pun_rejected_chatbot": "1/8",
+  "pun_accepted_balanced": "6/8",
+  "pun_accepted_chatbot": "8/8",
+  "mean_p_non_pun": 0.524,
+  "mean_p_pun": 0.567,
+  "non_pun_rows": [
+   [
+    "The electrician fixed the outlet.",
+    0.53,
+    "outlet"
+   ],
+   [
+    "I deposited the check at the bank.",
+    0.58,
+    "check"
+   ],
+   [
+    "The fisherman caught a large bass.",
+    0.67,
+    "caught"
+   ],
+   [
+    "She planted tulips in the garden.",
+    0.59,
+    "planted"
+   ],
+   [
+    "The teacher graded the exams last night.",
+    0.63,
+    "graded"
+   ],
+   [
+    "The pitcher threw a fastball to the batter.",
+    0.63,
+    "pitcher"
+   ],
+   [
+    "He walked his dog around the block.",
+    0.41,
+    "block"
+   ],
+   [
+    "We had pasta for dinner and watched a movie.",
+    0.16,
+    "watched"
+   ]
+  ],
+  "pun_rows": [
+   [
+    "I used to be a banker, but I lost interest.",
+    0.37,
+    "lost"
+   ],
+   [
+    "The electrician was shocked when he received the bill.",
+    0.49,
+    "bill"
+   ],
+   [
+    "I used to work in a shoe recycling shop. It was sole destroying.",
+    0.66,
+    "sole"
+   ],
+   [
+    "Time flies like an arrow; fruit flies like a banana.",
+    0.78,
+    "flies"
+   ],
+   [
+    "I'm reading a book about anti-gravity. It's impossible to put down.",
+    0.52,
+    "book"
+   ],
+   [
+    "The past, present and future walked into a bar. It was tense.",
+    0.8,
+    "present"
+   ],
+   [
+    "I wondered why the baseball was getting bigger. Then it hit me.",
+    0.41,
+    "bigger"
+   ],
+   [
+    "The scarecrow won an award because he was outstanding in his field.",
+    0.5,
+    "outstanding"
+   ]
+  ]
+ },
+ "data_problems": []
+}
